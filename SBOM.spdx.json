@@ -2,20 +2,20 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2026-04-16T08:25:56Z",
+    "created": "2026-11-10T02:43:55Z",
     "creators": [
       "Organization: NXP"
     ],
-    "licenseListVersion": "3.26"
+    "licenseListVersion": "3.28"
   },
-  "name": "backoffalgorithm-v26.06.00",
+  "name": "backoffalgorithm-v26.12.00",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://nxp.com/spdx/3e6b101b-bf36-4119-bf6a-e03e65d9be5f",
+  "documentNamespace": "https://nxp.com/spdx/f8b9c02c-70ff-4799-b93c-15bd487bb46c",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-3e6b101b-bf36-4119-bf6a-e03e65d9be5f",
+      "SPDXID": "SPDXRef-package-f8b9c02c-70ff-4799-b93c-15bd487bb46c",
       "name": "backoffalgorithm",
-      "versionInfo": "v26.06.00",
+      "versionInfo": "v26.12.00",
       "licenseConcluded": "(BSD-3-Clause)",
       "licenseDeclared": "(BSD-3-Clause)",
       "downloadLocation": "https://github.com/nxp-mcuxpresso/backoffalgorithm",
@@ -29,7 +29,7 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-3e6b101b-bf36-4119-bf6a-e03e65d9be5f"
+      "relatedSpdxElement": "SPDXRef-package-f8b9c02c-70ff-4799-b93c-15bd487bb46c"
     }
   ]
 }
